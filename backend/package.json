@@ -1,0 +1,26 @@
+{
+  "name": "marketreach-customer-populator",
+  "version": "1.0.0",
+  "description": "Populate customers table with dummy data for MarketReach project",
+  "main": "populate-customers.js",
+  "scripts": {
+    "start": "node populate-customers.js",
+    "populate": "node populate-customers.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "postgresql",
+    "supabase",
+    "customer",
+    "data-population"
+  ],
+  "author": "MarketReach Team",
+  "license": "MIT",
+  "dependencies": {
+    "pg": "^8.11.3",
+    "dotenv": "^16.3.1"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
